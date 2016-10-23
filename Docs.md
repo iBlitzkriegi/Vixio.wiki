@@ -31,7 +31,7 @@
 * [discord ]mention tag of [discord ]role [with id ]%string%
 
 **Events:**
-* discord ]guild message [receive][d]
+* [discord ]guild message [receive][d]
 * [discord ]private message [receive][d]
 * [discord ]guild [member ]leave
 * [discord ]guild [member ]join
