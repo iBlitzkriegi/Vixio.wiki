@@ -1,1 +1,1 @@
-Need help? Join the Discord server [here](https://discord.gg/kNHmqYH2)!
+Need help? Join the Discord server [here](https://discord.gg/kNHmqYH)!
